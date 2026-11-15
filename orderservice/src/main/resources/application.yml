@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: OrderService
+
+server:
+  port: 8086
+  
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8085/eureka
+  
+    fetch-registry: true
+    register-with-eureka: true

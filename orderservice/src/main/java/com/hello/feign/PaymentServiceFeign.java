@@ -1,0 +1,15 @@
+package com.hello.feign;
+
+import org.springframework.cloud.openfeign.FeignClient;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+
+@FeignClient(name = "PaymentService")
+public interface PaymentServiceFeign {
+
+	@GetMapping("/pay/status/{pidd}")
+	String pay(@PathVariable int pidd);
+//1
+//2
+}

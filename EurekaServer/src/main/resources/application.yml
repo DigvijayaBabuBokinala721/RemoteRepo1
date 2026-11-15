@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: EurekaServerr
+
+server:
+  port: 8085
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8085/eureka
+    register-with-eureka: false
+    fetch-registry: false
