@@ -12,4 +12,5 @@ public interface PaymentServiceFeign {
 	String pay(@PathVariable int pidd);
 //1
 //2
+//3
 }
