@@ -19,10 +19,4 @@ public interface PaymentServiceFeign {
 //7
 //8
 //9
-//10
-//fe2
-//fe1
-//hello
-//hi
-//fe2
 }
