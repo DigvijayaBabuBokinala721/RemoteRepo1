@@ -36,5 +36,4 @@ public interface PaymentServiceFeign {
 //23
 //24
 //25
-//25(t2)
 }
