@@ -29,4 +29,12 @@ public interface PaymentServiceFeign {
 //17
 //18
 //19
+//t1
+//20
+//21
+//22
+//23
+//24
+//25
+//25(t2)
 }
